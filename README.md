@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sampathkumar D Itagi 👋
 
-<!--
-**SAMPATHKUMAR12/SAMPATHKUMAR12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevOps & Cloud Engineer** based in Stuttgart, Germany  
+M.Sc. Information Technology, University of Stuttgart
 
-Here are some ideas to get you started:
+I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code, with a background in data engineering and ML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I do
+- ☸️ Run and automate Kubernetes platforms (Docker, Helm, ArgoCD)
+- 🔄 Build CI/CD pipelines with GitHub Actions and GitLab CI
+- 🏗️ Manage infrastructure as code with Terraform and Ansible on Azure and AWS
+- 📈 Monitor systems with Prometheus and Grafana, and handle incidents SRE-style
+- 📊 Build data pipelines and deploy ML workloads on cloud-native platforms
+
+### 💼 Experience
+- **PwC (Bengaluru)**: DevOps / Site Reliability Engineer, production AKS, GitOps, on-call (2 years)
+- **University of Stuttgart & Fraunhofer IPA**: Kubernetes deployments, CI/CD and ML infrastructure
+- **Mercedes-Benz**: Production monitoring and data analytics (working student)
+
+### 🧰 Tech stack
+`Kubernetes` `Docker` `Helm` `ArgoCD` `Terraform` `Ansible` `GitHub Actions` `GitLab CI`
+`Azure` `AWS` `Prometheus` `Grafana` `Linux` `Bash` `Python` `SQL`
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/sampathkumar-d-itagi-50b779195/) · sditagi@gmail.com

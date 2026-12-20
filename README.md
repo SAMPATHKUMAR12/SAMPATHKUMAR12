@@ -5,7 +5,7 @@ M.Sc. Information Technology, University of Stuttgart
 
 I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code on Azure and AWS.
 
-- ### 📌 Featured projects
+### 📌 Featured projects
 - [k8s-gitops-platform](https://github.com/SAMPATHKUMAR12/k8s-gitops-platform) – GitOps delivery with GitHub Actions, ArgoCD, Trivy and Prometheus/Grafana
 - [AWS Terraform project](LINK) – Highly available app on ECS Fargate with reusable Terraform modules
 - [s3-lambda-csv-pipeline](https://github.com/SAMPATHKUMAR12/s3-lambda-csv-pipeline) – Event-driven serverless pipeline on AWS (S3, Lambda, SNS, CloudWatch) with Terraform

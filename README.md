@@ -3,19 +3,11 @@
 **DevOps & Cloud Engineer** based in Stuttgart, Germany  
 M.Sc. Information Technology, University of Stuttgart
 
-I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code, with a background in data engineering and ML.
+I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code on Azure and AWS.
 
-### 🛠️ What I do
--  Run and automate Kubernetes platforms (Docker, Helm, ArgoCD)
--  Build CI/CD pipelines with GitHub Actions and GitLab CI
--  Manage infrastructure as code with Terraform and Ansible on Azure and AWS
--  Monitor systems with Prometheus and Grafana, and handle incidents SRE-style
--  Build data pipelines and deploy ML workloads on cloud-native platforms
-
-### 💼 Experience
-- **PwC (Bengaluru)**: DevOps / Site Reliability Engineer, production AKS, GitOps, on-call (2 years)
-- **University of Stuttgart & Fraunhofer IPA**: Kubernetes deployments, CI/CD and ML infrastructure
-- **Mercedes-Benz**: Production monitoring and data analytics (working student)
+### 📌 Featured projects
+- [k8s-gitops-platform](https://github.com/SAMPATHKUMAR12/k8s-gitops-platform) – GitOps delivery with GitHub Actions, ArgoCD, Trivy and Prometheus/Grafana
+- [AWS Terraform project](https://github.com/SAMPATHKUMAR12/aws-terraform-platform) – Highly available app on ECS Fargate with reusable Terraform modules
 
 ### 🧰 Tech stack
 `Kubernetes` `Docker` `Helm` `ArgoCD` `Terraform` `Ansible` `GitHub Actions` `GitLab CI`

@@ -6,14 +6,15 @@ M.Sc. Information Technology, University of Stuttgart
 I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code on Azure and AWS.
 
 ### 📌 Featured projects
+- [secure-java-delivery-pipeline](https://github.com/SAMPATHKUMAR12/secure-java-delivery-pipeline) – Trunk-based Jenkins pipeline with SonarQube, Trivy, OWASP ZAP and SBOM that publishes only verified images
 - [k8s-gitops-platform](https://github.com/SAMPATHKUMAR12/k8s-gitops-platform) – GitOps delivery with GitHub Actions, ArgoCD, Trivy and Prometheus/Grafana
-- [AWS Terraform project](LINK) – Highly available app on ECS Fargate with reusable Terraform modules
+- [aws-terraform-platform](https://github.com/SAMPATHKUMAR12/aws-terraform-platform) – Highly available app on ECS Fargate with reusable Terraform modules
 - [s3-lambda-csv-pipeline](https://github.com/SAMPATHKUMAR12/s3-lambda-csv-pipeline) – Event-driven serverless pipeline on AWS (S3, Lambda, SNS, CloudWatch) with Terraform
 - [minicloud-api](https://github.com/SAMPATHKUMAR12/minicloud-api) – REST API in Go for managing cloud servers, with tests
 
 ### 🧰 Tech stack
-`Kubernetes` `Docker` `Helm` `ArgoCD` `Terraform` `Ansible` `GitHub Actions` `GitLab CI`
-`Azure` `AWS` `Prometheus` `Grafana` `Linux` `Bash` `Python` `SQL`
+`Kubernetes` `Docker` `Helm` `ArgoCD` `Terraform` `Ansible` `Jenkins` `GitHub Actions` `GitLab CI`
+`SonarQube` `Trivy` `OWASP ZAP` `Azure` `AWS` `Prometheus` `Grafana` `Linux` `Bash` `Python` `SQL`
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" title="Kubernetes" alt="Kubernetes" width="40" height="40"/>&nbsp;
@@ -22,6 +23,7 @@ I build and run reliable Kubernetes platforms, automate delivery with CI/CD and 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" title="Argo CD" alt="Argo CD" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" title="Terraform" alt="Terraform" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" title="Ansible" alt="Ansible" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" title="Jenkins" alt="Jenkins" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" title="GitLab CI" alt="GitLab CI" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" title="Azure" alt="Azure" width="40" height="40"/>&nbsp;

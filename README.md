@@ -6,9 +6,9 @@ M.Sc. Information Technology, University of Stuttgart
 I build and run reliable Kubernetes platforms, automate delivery with CI/CD and GitOps, and manage infrastructure as code on Azure and AWS.
 
 ### 📌 Featured projects
-- [secure-java-delivery-pipeline](https://github.com/SAMPATHKUMAR12/secure-java-delivery-pipeline) – Trunk-based Jenkins pipeline with SonarQube, Trivy, OWASP ZAP and SBOM that publishes only verified images
 - [k8s-gitops-platform](https://github.com/SAMPATHKUMAR12/k8s-gitops-platform) – GitOps delivery with GitHub Actions, ArgoCD, Trivy and Prometheus/Grafana
 - [aws-terraform-platform](https://github.com/SAMPATHKUMAR12/aws-terraform-platform) – Highly available app on ECS Fargate with reusable Terraform modules
+- [secure-java-delivery-pipeline](https://github.com/SAMPATHKUMAR12/secure-java-delivery-pipeline) – Jenkins pipeline with SonarQube, Trivy, OWASP ZAP and SBOM that publishes only verified images
 - [s3-lambda-csv-pipeline](https://github.com/SAMPATHKUMAR12/s3-lambda-csv-pipeline) – Event-driven serverless pipeline on AWS (S3, Lambda, SNS, CloudWatch) with Terraform
 - [minicloud-api](https://github.com/SAMPATHKUMAR12/minicloud-api) – REST API in Go for managing cloud servers, with tests
 
